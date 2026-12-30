@@ -5,67 +5,67 @@
 <h1 align="center">Komonita</h1>
 
 <p align="center">
-  휴대폰에서 직접 실행하는 Android용 AI 어시스턴트<br>
-  <strong>한국어</strong> · <a href="./README.en.md">English</a>
+  On-device AI for Android. Chat, read text in photos, and ask questions about PDFs.<br>
+  <strong>English</strong> · <a href="./README.ko.md">한국어</a>
 </p>
 
-## [Android APK 다운로드](./komonita.apk?raw=true)
+## [Download the Android APK](./komonita.apk?raw=true)
 
-**3.3.10 · 17.7 MB · ARM64**　[파일 무결성 확인](./SHA256SUMS) · [이용 조건](./LICENSE) · [모델과 오픈소스](./THIRD_PARTY_NOTICES.md)
+**3.3.10 · 17.7 MB · ARM64**　[Checksum](./SHA256SUMS) · [App license](./LICENSE) · [Models and open source](./THIRD_PARTY_NOTICES.md)
 
-처음 실행하면 앱에서 모델 파일을 **약 9.23 GB** 내려받습니다. Wi-Fi에 연결하고 저장 공간을 10 GB 이상 확보해 주세요. 설치를 마치면 인터넷 연결 없이도 대화하고 사진이나 문서를 읽을 수 있습니다.
+The first time you open Komonita, the app downloads **about 9.23 GB** of model files. Use Wi-Fi and have at least 10 GB of free storage available. Once setup is complete, you can chat and work with photos and documents offline.
 
-## 이렇게 써 보세요
+## Try it
 
-| 하고 싶은 일 | 사용 방법 |
+| Task | Example |
 | --- | --- |
-| 영수증 읽기 | 사진을 첨부하고 “품목별 금액을 표로 정리하고 합계가 맞는지 확인해 줘.” |
-| 긴 문서 검토 | PDF나 텍스트 파일을 첨부하고 “제출 기한과 준비 서류만 뽑아 줘.” |
-| 사진으로 질문하기 | “간판에 적힌 문구와 바로 왼쪽에 있는 물건을 알려 줘.” |
-| 이어서 질문하기 | 같은 대화에서 “방금 정리한 내용을 영어로 옮겨 줘.” |
+| Check a receipt | Attach a photo and ask “List the items and prices in a table. Does the total add up?” |
+| Review a document | Attach a PDF or text file and ask “Which documents do I need to submit, and when are they due?” |
+| Read a scene | “What does the sign say, and what’s immediately to its left?” |
+| Ask a follow-up | In the same chat, ask “Translate that summary into Korean.” |
 
-간단한 질문에는 **빠른 답변**, 여러 단계를 거치는 문제에는 **추론 모드**를 선택하세요. 마이크로 질문하거나 웹 검색을 켜서 최근 자료를 찾아볼 수도 있습니다. 날짜와 금액 등 중요한 정보는 원본과 대조해 주세요.
+Choose **Fast Answer** for everyday questions or **Thinking Mode** for problems with several steps. You can also use the microphone or enable web search for recent information. Check important details such as dates and prices against the original.
 
-## 설치와 업데이트
+## Install or update
 
-1. Android 기기에서 [komonita.apk](./komonita.apk?raw=true)를 내려받아 엽니다. GitHub 파일 화면이 나오면 파일 상단의 다운로드 버튼을 누르세요.
-2. 앱을 설치하고 화면 언어를 한국어 또는 영어로 선택합니다.
-3. **다운로드 시작**을 누르고 예상 용량을 확인한 뒤 **다운로드**를 누릅니다. 앱이 [Hugging Face의 모델 팩](https://huggingface.co/DELIQuant/komonita-models)을 직접 받습니다. 중단되면 앱을 다시 열어 이어받을 수 있습니다.
+1. Open [komonita.apk](./komonita.apk?raw=true) on your Android device. If GitHub shows the file page, use the download button above the file.
+2. Install the app, then choose Korean or English.
+3. Tap **Start Download**, review the size and tap **Download**. Komonita retrieves the [model packs from Hugging Face](https://huggingface.co/DELIQuant/komonita-models). If the download stops, reopen the app to resume.
 
-**기존 사용자**는 앱을 삭제하지 않고 같은 서명의 새 APK를 열어 업데이트하세요. 앱을 삭제하거나 데이터를 지우면 기기에 보관한 대화와 모델을 잃을 수 있습니다.
+**Updating an existing installation?** Open a new APK signed with the same key and choose Update. Uninstalling or clearing app data can remove local chats and downloaded models.
 
-### 기기 호환성
+### Compatibility
 
-- Android 8.0 이상에서 64비트 ARM 앱(`arm64-v8a`)을 실행할 수 있어야 합니다.
-- 이 빌드는 ARMv8.2-A의 FP16 및 Dot Product 명령을 사용합니다. 오래된 64비트 기기에서는 일부 기능이 실행되지 않을 수 있습니다.
-- RAM은 8 GB 이상을 권장합니다. Galaxy S23(SM-S911N)에서 설치와 실행을 확인했습니다.
+- Android 8.0 or later with 64-bit ARM app support (`arm64-v8a`).
+- This build uses ARMv8.2-A with FP16 and Dot Product instructions. Some older 64-bit devices may be incompatible.
+- 8 GB of RAM or more is recommended. Installation and startup were tested on a Galaxy S23 (SM-S911N).
 
-### 네트워크와 대화 기록
+### Network use and chat history
 
-대화 기록은 기기에 저장되며 AI 답변은 기기에서 생성됩니다. **웹 검색은 기본적으로 꺼져 있습니다.** 웹 검색을 사용하면 질문을 바탕으로 만든 검색어가 외부 검색 서비스에 전송되고 검색 결과 페이지에 접속합니다. 민감한 정보를 다룰 때는 **웹 검색 → 검색 끄기**를 선택하세요.
+Komonita stores chat history and generates answers on your device. **Web search is off by default.** When enabled, it sends search terms derived from your question to external search services and visits pages from the results. For sensitive material, select **Web Search → Search Off**.
 
-### 3.3.10에서 달라진 점
+### Changes in 3.3.10
 
-- 상단 **Komonita 로고**를 누르면 **엔진 상태**가 먼저 열립니다. 옆의 **라이선스** 탭에서 모델 출처와 오픈소스 고지를 오프라인으로 읽을 수 있습니다.
-- 첫 설치 화면에서도 모델을 받기 전에 **라이선스**를 확인할 수 있습니다.
-- 영어 화면에서 **Thinking Mode** 버튼이 앱 이름을 가리던 문제를 수정했습니다.
+- Tap the **Komonita logo** to open **Engine status**. The adjacent **Licenses** tab lists model sources and third-party notices, available offline.
+- You can also read the licenses before downloading any models during setup.
+- The **Thinking Mode** button now adapts to the available space so the app name stays visible.
 
 <details>
-<summary>APK 버전과 서명 확인</summary>
+<summary>Verify the APK and signing certificate</summary>
 
-| 항목 | 값 |
+| Item | Value |
 | --- | --- |
-| 패키지 | `com.komonita.ai` |
-| 버전 | `3.3.10-Komonita` (64) |
+| Package | `com.komonita.ai` |
+| Version | `3.3.10-Komonita` (64) |
 | APK SHA-256 | `61698d4a4260ae373c5c8b65dda1d702589dc5fec2cf646624ac603a34286894` |
-| 서명 인증서 SHA-256 | `04a5a0b2caebc0df949e8a53bc0c60e38c1514bb0c42b60d2dd90ca6adf98b53` |
+| Signing certificate SHA-256 | `04a5a0b2caebc0df949e8a53bc0c60e38c1514bb0c42b60d2dd90ca6adf98b53` |
 
-Windows PowerShell에서 `Get-FileHash .\komonita.apk -Algorithm SHA256`으로 파일의 해시를 계산한 뒤 위의 **APK SHA-256** 값과 비교하세요.
+In Windows PowerShell, run `Get-FileHash .\komonita.apk -Algorithm SHA256` and compare the result to the **APK SHA-256** value above.
 
 </details>
 
-## 라이선스
+## License
 
-© 2026 DELIQuant. Komonita 앱과 엔진의 독자 개발 부분은 [앱 사용 라이선스](./LICENSE)를 따릅니다. 이 저장소는 Android 설치 파일을 배포합니다. 앱과 양자화 도구의 소스 코드는 포함하지 않습니다.
+© 2026 DELIQuant. The [app license](./LICENSE) applies to the original portions of Komonita and its engine. This repository distributes the Android installer. Source code for the app and quantization tools is not included.
 
-모델 4종의 출처와 변환 내역, 라이브러리 및 글꼴별 이용 조건은 [제3자 고지](./THIRD_PARTY_NOTICES.md)에서 확인할 수 있습니다.
+See [third-party notices](./THIRD_PARTY_NOTICES.md) for the four upstream models, changes to the model files, and the terms for libraries and fonts.
