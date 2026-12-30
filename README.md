@@ -9,7 +9,9 @@
   <strong>English</strong> · <a href="./README.ko.md">한국어</a>
 </p>
 
-## [Download the Android APK](./komonita.apk?raw=true)
+## [Download the Android APK](./komonita.apk)
+
+On the GitHub file page, select **Download raw file** (↓) to save `komonita.apk`.
 
 **3.3.10 · 17.7 MB · ARM64**　[Checksum](./SHA256SUMS) · [App license](./LICENSE) · [Models and open source](./THIRD_PARTY_NOTICES.md)
 
@@ -28,7 +30,7 @@ Choose **Fast Answer** for everyday questions or **Thinking Mode** for problems 
 
 ## Install or update
 
-1. Open [komonita.apk](./komonita.apk?raw=true) on your Android device. If GitHub shows the file page, use the download button above the file.
+1. Go to the [APK file page](./komonita.apk), download the file, then open `komonita.apk` on your Android device.
 2. Install the app, then choose Korean or English.
 3. Tap **Start Download**, review the size and tap **Download**. Komonita retrieves the [model packs from Hugging Face](https://huggingface.co/DELIQuant/komonita-models). If the download stops, reopen the app to resume.
 
