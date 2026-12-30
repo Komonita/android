@@ -9,10 +9,6 @@
   <a href="./README.md">English</a> · <strong>한국어</strong>
 </p>
 
-## [Android APK 다운로드](./komonita.apk)
-
-GitHub 파일 화면에서 **Download raw file** (↓) 버튼을 누르면 `komonita.apk`가 저장됩니다.
-
 **3.3.11 · 17.7 MB · ARM64**　[파일 무결성 확인](./SHA256SUMS) · [이용 조건](./LICENSE) · [모델과 오픈소스](./THIRD_PARTY_NOTICES.md)
 
 처음 실행하면 앱에서 모델 파일을 **약 9.23 GB** 내려받습니다. Wi-Fi에 연결하고 저장 공간을 10 GB 이상 확보해 주세요. 설치를 마치면 인터넷 연결 없이도 대화하고 사진이나 문서를 읽을 수 있습니다.
