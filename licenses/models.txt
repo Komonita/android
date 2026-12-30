@@ -1,0 +1,29 @@
+모델 변경 고지 · MODIFICATION NOTICE
+
+DELIQuant가 아래 네 가지 모델을 Komonita에서 실행할 수 있도록 가중치를 양자화하고 파일 형식을 변환했습니다. 각 모델의 실행에 필요한 설정도 함께 구성했습니다. 원본 모델에는 Apache License 2.0이 적용됩니다. 전문은 라이선스 목록에서 확인할 수 있습니다.
+
+DELIQuant modified the following model weights through quantization and format conversion for on-device use in Komonita. Each archive includes runtime metadata prepared by DELIQuant. The four upstream models are licensed under Apache License 2.0. The full license is available in the licenses menu.
+
+1. Gemma 4 E2B-it
+Google DeepMind
+https://huggingface.co/google/gemma-4-E2B-it
+
+komonita_gemma4_e2b_v1.tar
+
+2. PaddleOCR-VL-1.8
+PaddlePaddle
+https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8
+
+komonita_paddleocr_vl18_rank101_v1.tar
+
+3. Qwen3-Embedding-0.6B
+4. Qwen3-Reranker-0.6B
+Qwen
+https://huggingface.co/Qwen/Qwen3-Embedding-0.6B
+https://huggingface.co/Qwen/Qwen3-Reranker-0.6B
+
+komonita_qwen3_search_v2.tar
+
+이 변환본은 DELIQuant가 배포합니다. 원 개발팀의 이름은 출처를 밝히기 위해 표기했습니다. 이 고지는 모델에 관한 것으로, Komonita 앱과 DELIQuant 변환 도구의 독자 개발 부분에는 별도의 조건이 적용됩니다.
+
+These converted packages are distributed by DELIQuant. The names identify upstream authors and do not imply endorsement. This notice covers the model distributions. It does not grant a license to separate proprietary Komonita application code or DELIQuant tooling.

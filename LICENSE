@@ -1,0 +1,80 @@
+Komonita 앱 사용 라이선스
+Komonita Application License
+
+Copyright © 2026 DELIQuant. All rights reserved.
+
+한국어
+
+1. 적용 범위
+
+이 라이선스는 DELIQuant가 권리를 보유한 Komonita Android 앱과 앱에 포함된
+독자 개발 엔진에 적용됩니다. DELIQuant는 아래에서 명시적으로 허락한 범위를
+제외한 모든 권리를 보유합니다.
+
+2. 허용되는 사용
+
+사용자는 이 저장소에서 배포하는 원본 APK를 내려받아 자신이 소유하거나
+관리하는 기기에 설치하고 직접 사용할 수 있습니다. 설치와 업데이트, 백업에
+필요한 복제도 허용됩니다. 이 사용권은 비독점적이며 양도할 수 없습니다.
+다른 사람에게 Komonita를 소개할 때는 이 저장소의 링크를 공유할 수 있습니다.
+
+3. 별도 허락이 필요한 행위
+
+아래 제4항이 적용되는 경우를 제외하고, 다음 행위에는 DELIQuant의 사전
+서면 허락이 필요합니다.
+
+- APK 또는 독자 개발 엔진을 수정하거나 다른 이름으로 재포장하는 행위
+- 원본이나 수정본을 다른 곳에 올려 배포하거나 판매하는 행위
+- 앱이나 엔진의 전부 또는 일부를 다른 제품이나 서비스에 통합하여 제공하는 행위
+- 독자 개발 부분을 역컴파일하거나 역어셈블하는 행위
+
+4. 제3자 권리 및 예외
+
+외부 AI 모델, 라이브러리, 글꼴 등은 각 구성요소의 라이선스를 따릅니다.
+이 라이선스는 해당 라이선스가 부여하는 권리를 제한하지 않습니다.
+모델별 출처, 변경 고지 및 라이선스 전문은 THIRD_PARTY_NOTICES.md와
+licenses/ 디렉터리에서 확인할 수 있습니다.
+
+이 라이선스는 관련 법령에 따라 제한할 수 없는 권리나 GitHub 이용약관이
+허용하는 공개 저장소 열람 및 포크 등의 권리를 제한하지 않습니다.
+
+
+English
+
+1. Scope
+
+This license applies to the portions of the Komonita Android application
+and its embedded engine owned by DELIQuant. DELIQuant reserves all rights
+not expressly granted below.
+
+2. Permitted use
+
+You may download the unmodified APK distributed through this repository,
+install it on devices you own or manage, and use it yourself. You may make
+copies needed for installation, updates, and backup. This license is
+nonexclusive and nontransferable. You may share a link to this repository
+with others.
+
+3. Activities requiring permission
+
+Subject to Section 4, the following activities require prior written
+permission from DELIQuant.
+
+- Modifying the APK or proprietary engine, or repackaging either under a
+  different name.
+- Redistributing the original or a modified copy elsewhere, including by
+  uploading it for others to download, or selling copies.
+- Incorporating all or part of the application or engine into another
+  product or service offered to others.
+- Decompiling or disassembling the proprietary portions.
+
+4. Third-party rights and exceptions
+
+Third-party AI models, libraries, fonts, and other components are governed
+by their respective licenses. This license does not restrict rights under
+those licenses. See THIRD_PARTY_NOTICES.md and the licenses/ directory for
+model sources, modification notices, and license texts.
+
+This license does not limit rights that cannot be restricted under
+applicable law or rights granted by the GitHub Terms of Service, including
+the right to view and fork a public repository on GitHub.
