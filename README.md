@@ -13,7 +13,7 @@
 
 On the GitHub file page, select **Download raw file** (↓) to save `komonita.apk`.
 
-**3.3.10 · 17.7 MB · ARM64**　[Checksum](./SHA256SUMS) · [App license](./LICENSE) · [Models and open source](./THIRD_PARTY_NOTICES.md)
+**3.3.11 · 17.7 MB · ARM64**　[Checksum](./SHA256SUMS) · [App license](./LICENSE) · [Models and open source](./THIRD_PARTY_NOTICES.md)
 
 The first time you open Komonita, the app downloads **about 9.23 GB** of model files. Use Wi-Fi and have at least 10 GB of free storage available. Once setup is complete, you can chat and work with photos and documents offline.
 
@@ -46,11 +46,9 @@ Choose **Fast Answer** for everyday questions or **Thinking Mode** for problems 
 
 Komonita stores chat history and generates answers on your device. **Web search is off by default.** When enabled, it sends search terms derived from your question to external search services and visits pages from the results. For sensitive material, select **Web Search → Search Off**.
 
-### Changes in 3.3.10
+### Changes in 3.3.11
 
-- Tap the **Komonita logo** to open **Engine status**. The adjacent **Licenses** tab lists model sources and third-party notices, available offline.
-- You can also read the licenses before downloading any models during setup.
-- The **Thinking Mode** button now adapts to the available space so the app name stays visible.
+- Tap the **Komonita logo** to find the contact email above **Engine status** and **Licenses**. Tap the address to copy it to your clipboard.
 
 <details>
 <summary>Verify the APK and signing certificate</summary>
@@ -58,13 +56,17 @@ Komonita stores chat history and generates answers on your device. **Web search 
 | Item | Value |
 | --- | --- |
 | Package | `com.komonita.ai` |
-| Version | `3.3.10-Komonita` (64) |
-| APK SHA-256 | `61698d4a4260ae373c5c8b65dda1d702589dc5fec2cf646624ac603a34286894` |
+| Version | `3.3.11-Komonita` (65) |
+| APK SHA-256 | `084f106de07666506149b52e1818ed2d5dbf5710593f4ef666631bcd12298078` |
 | Signing certificate SHA-256 | `04a5a0b2caebc0df949e8a53bc0c60e38c1514bb0c42b60d2dd90ca6adf98b53` |
 
 In Windows PowerShell, run `Get-FileHash .\komonita.apk -Algorithm SHA256` and compare the result to the **APK SHA-256** value above.
 
 </details>
+
+## Contact
+
+If you have any requests or questions, please email us at `core@orbitaldm.com`!
 
 ## License
 
