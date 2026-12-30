@@ -9,10 +9,6 @@
   <strong>English</strong> · <a href="./README.ko.md">한국어</a>
 </p>
 
-## [Download the Android APK](./komonita.apk)
-
-On the GitHub file page, select **Download raw file** (↓) to save `komonita.apk`.
-
 **3.3.11 · 17.7 MB · ARM64**　[Checksum](./SHA256SUMS) · [App license](./LICENSE) · [Models and open source](./THIRD_PARTY_NOTICES.md)
 
 The first time you open Komonita, the app downloads **about 9.23 GB** of model files. Use Wi-Fi and have at least 10 GB of free storage available. Once setup is complete, you can chat and work with photos and documents offline.
