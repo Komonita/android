@@ -9,9 +9,9 @@
   <a href="./README.md">English</a> · <strong>한국어</strong>
 </p>
 
-## [Android APK 다운로드](./komonita.apk)
+## [Android APK 다운로드](https://github.com/Komonita/android/releases/latest)
 
-GitHub 파일 화면에서 **Download raw file** (↓) 버튼을 누르면 `komonita.apk`가 저장됩니다.
+최신 릴리스 페이지의 **Assets**에서 **komonita.apk**를 선택하세요.
 
 **3.3.12 · 17.7 MB · ARM64**　[파일 무결성 확인](./SHA256SUMS) · [이용 조건](./LICENSE) · [모델과 오픈소스](./THIRD_PARTY_NOTICES.md)
 
@@ -30,7 +30,7 @@ GitHub 파일 화면에서 **Download raw file** (↓) 버튼을 누르면 `komo
 
 ## 설치와 업데이트
 
-1. [APK 파일 화면](./komonita.apk)에서 파일을 내려받은 뒤 Android 기기에서 `komonita.apk`를 엽니다.
+1. [최신 릴리스](https://github.com/Komonita/android/releases/latest)의 **Assets**에서 **komonita.apk**를 내려받고 Android 기기에서 파일을 엽니다.
 2. 앱을 설치하고 화면 언어를 한국어 또는 영어로 선택합니다.
 3. **다운로드 시작**을 누르고 예상 용량을 확인한 뒤 **다운로드**를 누릅니다. 앱이 [Hugging Face의 모델 팩](https://huggingface.co/DELIQuant/komonita-models)을 직접 받습니다. 중단되면 앱을 다시 열어 이어받을 수 있습니다.
 
