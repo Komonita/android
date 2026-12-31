@@ -9,7 +9,11 @@
   <a href="./README.md">English</a> · <strong>한국어</strong>
 </p>
 
-**3.3.11 · 17.7 MB · ARM64**　[파일 무결성 확인](./SHA256SUMS) · [이용 조건](./LICENSE) · [모델과 오픈소스](./THIRD_PARTY_NOTICES.md)
+## [Android APK 다운로드](./komonita.apk)
+
+GitHub 파일 화면에서 **Download raw file** (↓) 버튼을 누르면 `komonita.apk`가 저장됩니다.
+
+**3.3.12 · 17.7 MB · ARM64**　[파일 무결성 확인](./SHA256SUMS) · [이용 조건](./LICENSE) · [모델과 오픈소스](./THIRD_PARTY_NOTICES.md)
 
 처음 실행하면 앱에서 모델 파일을 **약 9.23 GB** 내려받습니다. Wi-Fi에 연결하고 저장 공간을 10 GB 이상 확보해 주세요. 설치를 마치면 인터넷 연결 없이도 대화하고 사진이나 문서를 읽을 수 있습니다.
 
@@ -42,9 +46,9 @@
 
 대화 기록은 기기에 저장되며 AI 답변은 기기에서 생성됩니다. **웹 검색은 기본적으로 꺼져 있습니다.** 웹 검색을 사용하면 질문을 바탕으로 만든 검색어가 외부 검색 서비스에 전송되고 검색 결과 페이지에 접속합니다. 민감한 정보를 다룰 때는 **웹 검색 → 검색 끄기**를 선택하세요.
 
-### 3.3.11에서 달라진 점
+### 3.3.12에서 달라진 점
 
-- 상단 **Komonita 로고**를 누르면 **엔진 상태**와 **라이선스** 탭 위에 문의 주소가 표시됩니다. 주소를 누르면 이메일 주소만 복사됩니다.
+- 주모델을 처음 내려받을 때 Hugging Face가 다운로드 통계를 집계할 수 있도록 `config.json`의 헤더를 한 번 요청합니다. 대화 내용이나 기기 식별자는 보내지 않습니다. 이 요청이 실패해도 다운로드는 계속됩니다.
 
 <details>
 <summary>APK 버전과 서명 확인</summary>
@@ -52,8 +56,8 @@
 | 항목 | 값 |
 | --- | --- |
 | 패키지 | `com.komonita.ai` |
-| 버전 | `3.3.11-Komonita` (65) |
-| APK SHA-256 | `084f106de07666506149b52e1818ed2d5dbf5710593f4ef666631bcd12298078` |
+| 버전 | `3.3.12-Komonita` (66) |
+| APK SHA-256 | `32c499968f7aa126c5c03aab43cc03b40581ab3d3c40871e9e9f2db9b509ccb0` |
 | 서명 인증서 SHA-256 | `04a5a0b2caebc0df949e8a53bc0c60e38c1514bb0c42b60d2dd90ca6adf98b53` |
 
 Windows PowerShell에서 `Get-FileHash .\komonita.apk -Algorithm SHA256`으로 파일의 해시를 계산한 뒤 위의 **APK SHA-256** 값과 비교하세요.

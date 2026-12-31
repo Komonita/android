@@ -2,9 +2,9 @@
 
 [English README](./README.md) · [한국어 README](./README.ko.md) · [App license / 앱 사용 라이선스](./LICENSE)
 
-Komonita 3.3.11에서 사용하는 모델, 라이브러리와 글꼴은 각 권리자의 라이선스를 따릅니다. 아래 고지문 7개는 배포 APK에 포함된 파일과 동일합니다. 앱 상단 **Komonita → 라이선스**에서도 확인할 수 있습니다.
+Komonita 3.3.12에서 사용하는 모델, 라이브러리와 글꼴은 각 권리자의 라이선스를 따릅니다. 아래 고지문 7개는 배포 APK에 포함된 파일과 동일합니다. 앱 상단 **Komonita → 라이선스**에서도 확인할 수 있습니다.
 
-The models, libraries and fonts used by Komonita 3.3.11 retain their respective licenses. The seven notice files linked below are identical to the copies in the APK. To read them offline, tap **Komonita → Licenses**.
+The models, libraries and fonts used by Komonita 3.3.12 retain their respective licenses. The seven notice files linked below are identical to the copies in the APK. To read them offline, tap **Komonita → Licenses**.
 
 ## AI 모델 · AI models
 
