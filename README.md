@@ -70,6 +70,6 @@ If you have any requests or questions, please email us at `core@orbitaldm.com`!
 
 ## License
 
-© 2026 DELIQuant. The [app license](./LICENSE) applies to the original portions of Komonita and its engine. This repository distributes the Android installer. Source code for the app and quantization tools is not included.
+© 2026 DELIQuant. The [app license](./LICENSE) applies to the original portions of Komonita and its engine. This repository distributes the Android installer.
 
 See [third-party notices](./THIRD_PARTY_NOTICES.md) for the four upstream models, changes to the model files, and the terms for libraries and fonts.
