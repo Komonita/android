@@ -70,6 +70,6 @@ Windows PowerShell에서 `Get-FileHash .\komonita.apk -Algorithm SHA256`으로 �
 
 ## 라이선스
 
-© 2026 DELIQuant. Komonita 앱과 엔진의 독자 개발 부분은 [앱 사용 라이선스](./LICENSE)를 따릅니다. 이 저장소는 Android 설치 파일을 배포합니다. 앱과 양자화 도구의 소스 코드는 포함하지 않습니다.
+© 2026 DELIQuant. Komonita 앱과 엔진의 독자 개발 부분은 [앱 사용 라이선스](./LICENSE)를 따릅니다. 이 저장소는 Android 설치 파일을 배포합니다.
 
 모델 4종의 출처와 변환 내역, 라이브러리 및 글꼴별 이용 조건은 [제3자 고지](./THIRD_PARTY_NOTICES.md)에서 확인할 수 있습니다.
